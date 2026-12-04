@@ -1508,7 +1508,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1762,7 +1763,7 @@
       "name": "Değer Alt Çizgi — ikonsuz büyük başlıklar, akan alt çizgi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2024,8 +2025,8 @@
       "name": "Ekip Portre Ray — koyu zeminde kaydırılan uzun portreler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-text, #111318)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2135,8 +2136,8 @@
       "name": "Yorum Kayan Şerit — iki yönde akan alıntı bantları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-text, #111318)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2499,10 +2500,39 @@
         "tekAcik": true,
         "ilkAcik": true,
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "title": {
+          "tr": "Sıkça sorulan sorular",
+          "en": "Frequently asked questions",
+          "ar": "الأسئلة الشائعة"
+        },
+        "description": {
+          "tr": "Merak edilenler ve kısa yanıtlar.",
+          "en": "Common questions and short answers.",
+          "ar": "أسئلة متكررة وإجابات موجزة."
+        }
       },
       "data": [
         {
+          "question": {
+            "tr": "Doğum hazırlık kursuna kaçıncı haftada başlanır?",
+            "en": "When in pregnancy should I start the birth class?",
+            "ar": "متى أبدأ دورة التحضير للولادة؟"
+          },
+          "answer": {
+            "tr": "Genellikle gebeliğin ikinci yarısında başlanır; hekiminize danışarak karar verin.",
+            "en": "It usually starts in the second half of pregnancy; decide together with your doctor.",
+            "ar": "تبدأ عادةً في النصف الثاني من الحمل؛ استشيري طبيبكِ قبل القرار."
+          },
           "soru": {
             "tr": "Doğum hazırlık kursuna kaçıncı haftada başlanır?",
             "en": "When in pregnancy should I start the birth class?",
@@ -2515,6 +2545,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Acil bir durumda ne yapmalıyım?",
+            "en": "What should I do in an emergency?",
+            "ar": "ماذا أفعل في حالة طارئة؟"
+          },
+          "answer": {
+            "tr": "Kanama, şiddetli ağrı ya da bebek hareketlerinde azalma gibi durumlarda 112’yi arayın veya en yakın acile gidin; bu site acil hat değildir.",
+            "en": "In case of bleeding, severe pain or reduced baby movements call 112 or go to the nearest emergency room; this site is not an emergency line.",
+            "ar": "عند النزيف أو الألم الشديد أو انخفاض حركة الجنين اتصلي بـ 112 أو توجهي لأقرب طوارئ؛ هذا الموقع ليس خط طوارئ."
+          },
           "soru": {
             "tr": "Acil bir durumda ne yapmalıyım?",
             "en": "What should I do in an emergency?",
@@ -2527,6 +2567,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Sitedeki görseller ve veriler gerçek midir?",
+            "en": "Are the images and data on the site real?",
+            "ar": "هل الصور والبيانات في الموقع حقيقية؟"
+          },
+          "answer": {
+            "tr": "Hayır; bu bir kurulum örneğidir. Görseller temsilî; adlar, rakamlar ve kişiler kurgusaldır.",
+            "en": "No; this is a setup example. Images are representative; names, figures and people are fictional.",
+            "ar": "لا؛ هذا مثال تركيب. الصور تمثيلية والأسماء والأرقام والشخصيات افتراضية."
+          },
           "soru": {
             "tr": "Sitedeki görseller ve veriler gerçek midir?",
             "en": "Are the images and data on the site real?",
@@ -2539,6 +2589,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Fiyatlar nasıl belirlenir?",
+            "en": "How are prices determined?",
+            "ar": "كيف تُحدَّد الأسعار؟"
+          },
+          "answer": {
+            "tr": "Kurs ve randevu türüne göre belirlenir; güncel bilgi için bizimle iletişime geçin.",
+            "en": "Prices depend on the class or appointment type; contact us for current rates.",
+            "ar": "تعتمد الأسعار على نوع الدورة أو الموعد؛ تواصلوا معنا للأسعار الحالية."
+          },
           "soru": {
             "tr": "Fiyatlar nasıl belirlenir?",
             "en": "How are prices determined?",
@@ -2857,7 +2917,7 @@
       "local": "body",
       "desing": {
         "img": "klinik-hero-resepsiyon.webp",
-        "bgcolor": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Anne Kısım",
@@ -3107,7 +3167,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Randevu için formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form to book; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املئي النموذج لحجز موعد؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420250103",
